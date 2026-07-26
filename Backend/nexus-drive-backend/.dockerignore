@@ -1,0 +1,6 @@
+mysql_data
+uploads
+target
+.git
+.idea
+*.log
