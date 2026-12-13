@@ -16,11 +16,6 @@ import javax.net.ssl.TrustManager;
 import javax.net.ssl.X509TrustManager;
 import org.springframework.stereotype.Component;
 
-/**
- *
- * @author pneth
- */
-
 @Component
 public class BrevoMail {
     
@@ -28,7 +23,7 @@ public class BrevoMail {
     
     private static final String API_KEY = dotenv.get("BREVO_MAIL_API_KEY");
 
-    private static final String SENDER_EMAIL = "pasindunethsaraweerasuriya01@gmail.com"; 
+    private static final String SENDER_EMAIL = "senderEmail"; 
     private static final String SENDER_NAME = "NexusDrive Security";
 
     public void sendEmail(String toEmail, String subject, String htmlContent) {
@@ -68,7 +63,7 @@ public class BrevoMail {
 
             // END SSL BYPASS CODE
             
-            URL url = new URL("https://api.brevo.com/v3/smtp/email");
+            URL url = new URL("mailurl");
             
             HttpURLConnection conn = (HttpURLConnection) url.openConnection();
 
