@@ -1,41 +1,41 @@
-# 🚗 NexusDrive — Car Sale & Showroom Management Web Application
+# 🚗 NexusDrive — Car Sale & Showroom Web Application
 
-A full-stack automotive e-commerce and showroom inventory management platform built to streamline vehicle listings, buyer inquiries, and dealership operations.
+A full-stack automotive e-commerce and dealership management platform featuring complete vehicle listings and a high-security admin control panel.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### **Frontend**
+**Frontend**
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
+![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
 
-### **Backend & Database**
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Jakarta EE / Spring](https://img.shields.io/badge/Jakarta_EE-5382A1?style=for-the-badge&logo=java&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+**Backend & Database**
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### **Tools & Services**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+**Security**
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![AES/CBC](https://img.shields.io/badge/Encryption-AES%2FCBC-critical?style=for-the-badge)
+![BCrypt](https://img.shields.io/badge/Hashing-BCrypt-blue?style=for-the-badge)
 
 ---
 
 ## ✨ Key Features
 
-- **🚘 Vehicle Listings & Filtering:** Browse cars with advanced search filters (brand, model, year, price range, fuel type, and transmission).
-- **👤 Customer Portal:** User authentication, saved/wishlist vehicles, and direct test-drive or purchase inquiry booking.
-- **🛡️ Admin Control Panel:** Complete CRUD operations to add, update, or remove vehicle listings, manage stock availability, and track customer inquiries.
-- **📧 Automated Email Notifications:** Integrated email service for inquiry confirmations and status updates.
-- **📱 Responsive Dark/Modern UI:** Optimized across desktop and mobile devices.
+- **🚘 Complete Vehicle Listings:** Dynamic showroom catalog with detailed vehicle specifications, image galleries, and smooth **GSAP** animations.
+- **🛡️ High-Security Admin Panel:** Role-based administrative dashboard to manage vehicle inventory, listings, and dealership operations.
+- **🔐 Multi-Layered Security:** Stateless **JWT** authentication, **BCrypt** password hashing, and **AES/CBC** encryption to protect user credentials, sensitive data, and administrative endpoints.
+- **⚡ Modern Full-Stack Architecture:** Fast **Next.js** frontend integrated via **Axios** with a scalable **Spring Boot** REST API and **MySQL** database.
 
 ---
 
-## 📂 Project Structure
+## 📸 Screenshots
 
-```text
-NexusDrive-Car-Sale-Web-Application/
-├── frontend/          # Next.js client & admin UI
-├── backend/           # Java REST API & business logic
-└── database/          # SQL schema & seed scripts
+| | |
+|:---:|:---:|
+| ![Screenshot 1](1.png) | ![Screenshot 2](2.png) |
+| ![Screenshot 3](3.png) | ![Screenshot 4](4.png) |
+| ![Screenshot 5](5.png) | ![Screenshot 6](6.png) |
+| ![Screenshot 7](7.png) | ![Screenshot 8](8.png) |
