@@ -13,8 +13,8 @@ A full-stack automotive e-commerce and showroom inventory management platform bu
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
 ### **Backend & Database**
-![Java]
-![Jakarta EE / Spring]
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Jakarta EE / Spring](https://img.shields.io/badge/Jakarta_EE-5382A1?style=for-the-badge&logo=java&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### **Tools & Services**
