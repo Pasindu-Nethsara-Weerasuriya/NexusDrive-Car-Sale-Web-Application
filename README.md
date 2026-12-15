@@ -19,7 +19,6 @@ A full-stack automotive e-commerce and showroom inventory management platform bu
 
 ### **Tools & Services**
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
 
 ---
 
