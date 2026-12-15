@@ -97,7 +97,7 @@ const Footer = () => {
 
                             <Image src="/icon/location_icon.svg" width={20} height={20} alt="location" className="w-5 h-5 shrink-0 object-contain mt-0.5 opacity-80" />
 
-                            <span className="leading-relaxed">217/2, Horagolla, Ganemulla</span>
+                            <span className="leading-relaxed">1/1, Colombo, Sri Lanka</span>
 
                         </div>
 
@@ -153,7 +153,7 @@ const Footer = () => {
 
             <div className="max-w-7xl mx-auto border-t border-gray-800 mt-10 pt-6 text-center text-[12px] text-gray-500 font-jakarta tracking-wider">
 
-                &copy; {new Date().getFullYear()} Nexus Drive. Built by <Link href="https://lifesystemsincorporated.com/" target="_blank">Life Systems Inc.</Link> All Rights Reserved.
+                &copy; {new Date().getFullYear()} Nexus Drive. Built by <Link href="link" target="_blank">Life Systems Inc.</Link> All Rights Reserved.
 
             </div>
 

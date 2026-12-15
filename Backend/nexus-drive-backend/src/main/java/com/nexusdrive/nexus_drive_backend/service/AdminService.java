@@ -52,7 +52,7 @@ public class AdminService {
 
         String encryptEmail = DataSecurityUtil.encrypt(email);
 
-        System.out.println("encruptEmailis :" + encryptEmail);
+        System.out.println("encryptEmailis :" + encryptEmail);
 
         System.out.println("hashEmail " + DataSecurityUtil.hash(email));
 
@@ -247,7 +247,7 @@ public class AdminService {
                 } else {
 
                     //if the vCode not equal
-                    System.out.println("verifiocation code not found");
+                    System.out.println("verification code not found");
 
                     return AuthStatus.INVALID_OTP;
 
@@ -499,7 +499,7 @@ public class AdminService {
                 
                 //not equal
                 
-                 System.out.println("hashconPW: "+hashConfirmPassword+" "+"hashNewPw: "+hashNewPassword);
+                System.out.println("hashconPW: "+hashConfirmPassword+" "+"hashNewPw: "+hashNewPassword);
                 
                 return AuthStatus.INVALID_PASSWORD; //enter the same password request
                 

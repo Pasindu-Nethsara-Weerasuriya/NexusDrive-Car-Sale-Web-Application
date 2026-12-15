@@ -5,7 +5,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Image from "next/image";
 import { useRef } from "react";
-import Link from "next/link"; // Link එක import කරන්න
+import Link from "next/link";
 
 const ContactUs = () => {
 
@@ -101,7 +101,7 @@ const ContactUs = () => {
 
                                 {/* mail send btn remember add our mail to here */}
 
-                                <Link href="https://mail.google.com/mail/?view=cm&fs=1&to=pasindunethsaraweerasuriya01@gmail.com" target="_blank" className="group flex flex-row items-center justify-center gap-4 w-full bg-[#70256A] hover:bg-[#8C2E85] text-white font-sync font-bold tracking-widest py-5 rounded-[14px] uppercase transition-all duration-300 shadow-[0_0_20px_rgba(112,37,106,0.5)] hover:shadow-[0_0_30px_rgba(157,59,149,0.6)]">
+                                <Link href="mail" target="_blank" className="group flex flex-row items-center justify-center gap-4 w-full bg-[#70256A] hover:bg-[#8C2E85] text-white font-sync font-bold tracking-widest py-5 rounded-[14px] uppercase transition-all duration-300 shadow-[0_0_20px_rgba(112,37,106,0.5)] hover:shadow-[0_0_30px_rgba(157,59,149,0.6)]">
 
                                     <span>Send An Email</span>
 
