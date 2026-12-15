@@ -35,7 +35,7 @@ A full-stack automotive e-commerce and dealership management platform featuring 
 
 | | |
 |:---:|:---:|
-| ![Screenshot 1](img1.png) | ![Screenshot 2](img2.png) |
-| ![Screenshot 3](img3.png) | ![Screenshot 4](img4.png) |
-| ![Screenshot 5](img5.png) | ![Screenshot 6](img6.png) |
-| ![Screenshot 7](img7.png) |
+| ![Screenshot 1](Screenshots/img1.png) | ![Screenshot 2](Screenshots/img2.png) |
+| ![Screenshot 3](Screenshots/img3.png) | ![Screenshot 4](Screenshots/img4.png) |
+| ![Screenshot 5](Screenshots/img5.png) | ![Screenshot 6](Screenshots/img6.png) |
+| ![Screenshot 7](Screenshots/img7.png) |
